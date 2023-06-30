@@ -62,12 +62,14 @@ js和json文件模板可以在File | Settings | Editor | File and Code Templates
 从ttml文件中创建ttss类选择器
 ---
 在ttml文件中的元素的class属性中，输入一个新的class，将光标移动到class上，使用快捷键Alt + Enter，即可在当前组件的ttss文件或app.ttss中创建class
+
 ![paste image](http://imgs.sugood.xyz/1688105437140yb1f7r26.png?imageslim)
 
 从ttml创建wxss ID选择器
 ---
 
 在ttml文件中的元素的id属性中，输入一个新的id，将光标移动到id上，使用快捷键Alt + Enter，即可在当前组件的ttss文件中创建id选择器
+
 ![paste image](http://imgs.sugood.xyz/1688105608144ekc0n9w7.png?imageslim)
 
 从ttml中创建js事件处理函数
@@ -76,6 +78,7 @@ js和json文件模板可以在File | Settings | Editor | File and Code Templates
 在ttml中监听元素的事件，可在对应的js文件中创建事件处理函数
 
 ![paste image](http://imgs.sugood.xyz/16881057534786e1jme3a.png?imageslim)
+
 
 其他
 ---
